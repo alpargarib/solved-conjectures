@@ -47,7 +47,8 @@ For general $L$, the Lean proof builds the two path labelings it needs from expl
 
 The written proof, with the $L = 5$ formulas and a second argument for all $L \ge 5$ via classical path theorems, is in [PROOF.md](PROOF.md).
 
-## Still open
+## Related work
 
-- Rofa's broader conjecture, that *every* spider (legs of different lengths) is 0-rotatable.
-- The question of whether all rooted symmetric trees are 0-rotatable.
+S. Levinstein published an independent proof for every leg length ([Zenodo 24536097](https://doi.org/10.5281/zenodo.24536097), 25 November 2026), shortly before this one.
+
+Rofa's two broader conjectures, for *all* spiders and for *all* rooted symmetric trees, are false. The spider with legs of lengths 3, 1, 1 is a counterexample to both, by a 2004 theorem of van Bussel. [Result 6](../symmetric-trees/) proves the second one for trees with four levels.

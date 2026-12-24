@@ -13,6 +13,7 @@ The main theorem is fully checked by Lean, with no `sorry` and no axioms beyond 
 | 1 | [Rofa's 0-rotatability conjecture for symmetric spiders](results/symmetric-spiders/) | Proved for every leg length $L \ge 5$. With the known cases $L \le 4$, every symmetric spider is 0-rotatable. |
 | 2 | [Khrulev's question on rational-angled hyperbolic polygons](results/hyperbolic-polygons/) | Answered for every odd $n \ge 5$: exactly two transcendental sides is possible. With Khrulev's bound, the maximum number of algebraic sides is exactly $n-2$ for every $n \ge 4$. |
 | 5 | [Excedances of graph-supported permutations](results/graph-excedances/) | Answers a question of Yaqubi and Mirzavaziri: for every complex $t_0 \notin \lbrace 0, 1, -1 \rbrace$, the polynomial $E_{G,<}(x,1,t_0)$ is the same for all vertex orders only if every block of $G$ is complete. The converse is in their paper. |
+| 6 | [Rofa's 0-rotatability conjecture for rooted symmetric trees](results/symmetric-trees/) | Proved for all trees with four levels. With five levels it is false: the brooms $T(1,1,1,m)$ are 0-rotatable exactly when $m+3$ is divisible by $3$ or $4$ (a case of a 2004 theorem of van Bussel). Partial progress related to the Graceful Tree Conjecture, which stays open. |
 
 ## Written proof and computer checks
 
@@ -42,6 +43,8 @@ python3 results/backbite-dirac/scripts/verify_moves.py          # needs nauty's 
 python3 results/hyperbolic-polygons/scripts/verify.py           # needs mpmath
 python3 results/hyperbolic-polygons/scripts/independent_check.py
 python3 results/graph-excedances/scripts/check_small_graphs.py 6   # needs nauty's geng
+python3 results/symmetric-trees/scripts/construct.py 12
+python3 results/symmetric-trees/scripts/check_independent.py 17 13
 python3 results/erdos-635/scripts/check_prime_powers.py          # the 160 million check is described on its page
 ```
 
@@ -49,7 +52,7 @@ The same Lean build runs automatically on every push (see the Actions tab).
 
 ## Credits
 
-Alpar Garib, together with Claude (Anthropic) and GPT Astra (OpenAI): 6.2 for results 1 and 3, 6.3 for results 2 and 4. Result 5 was made with Claude only.
+Alpar Garib, together with Claude (Anthropic) and GPT Astra (OpenAI): 6.2 for results 1 and 3, 6.3 for results 2 and 4. Results 5 and 6 were made with Claude only.
 
 The Lean proof of result 2 uses Yuyang Zhao's formalization of the Lindemann–Weierstrass theorem. See [NOTICE](NOTICE).
 

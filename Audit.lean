@@ -18,3 +18,12 @@ example : HyperbolicPolygons.MainStatement := fun n _ h => HyperbolicPolygons.ma
 example : GraphExcedance.MainStatement := GraphExcedance.main
 #check @GraphExcedance.blocksComplete_of_orderIndependent
 #print axioms GraphExcedance.main
+
+-- Result 6: the proofs match the statements in `SymmetricTrees/Statement.lean`.
+example : SymmetricTrees.FourLevelStatement := SymmetricTrees.fourLevel
+example : SymmetricTrees.BroomVertexStatement := SymmetricTrees.broomVertex
+example : SymmetricTrees.BroomStatement := SymmetricTrees.broom
+#print axioms SymmetricTrees.fourLevel
+#print axioms SymmetricTrees.broomVertex
+#print axioms SymmetricTrees.broom
+#print axioms SymmetricTrees.tree_isTree

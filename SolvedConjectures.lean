@@ -3,3 +3,4 @@ import SolvedConjectures.SymmetricSpiders.General
 import SolvedConjectures.HyperbolicPolygons.Main
 import SolvedConjectures.HyperbolicPolygons.Statement
 import SolvedConjectures.GraphExcedances.Main
+import SolvedConjectures.SymmetricTrees.Main
