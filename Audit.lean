@@ -13,3 +13,8 @@ example : HyperbolicPolygons.ConstructionStatement := fun n _ h => HyperbolicPol
 example : HyperbolicPolygons.MainStatement := fun n _ h => HyperbolicPolygons.main n h
 #check @HyperbolicPolygons.main
 #print axioms HyperbolicPolygons.main
+
+-- Result 5: the proof matches the statement in `GraphExcedances/Statement.lean`.
+example : GraphExcedance.MainStatement := GraphExcedance.main
+#check @GraphExcedance.blocksComplete_of_orderIndependent
+#print axioms GraphExcedance.main
