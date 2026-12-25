@@ -19,9 +19,9 @@ For $k \ge 1$ let $T_k = \lbrace s_1, \dots, s_k \rbrace$, and let $T_0 = \empty
 **Claim.** There are numbers $a_k$ and $a_{k-1}$ such that $C(T_k)$ splits into $a_k$ cycles, $C(T_{k-1})$ splits into $a_{k-1}$ cycles, and
 $$a_k + a_{k-1} \le 2s_k - s_1.$$
 
-*For $k = 1$:* take $a_1 = \gcd(s_1,n) \le s_1$ and $a_0 = 0$.
+**First step.** For $k = 1$, take $a_1 = \gcd(s_1,n) \le s_1$ and $a_0 = 0$.
 
-*From $k$ to $k+1$:* split $C(T_{k+1})$ into $C(T_{k-1})$ and $C(\lbrace s_k, s_{k+1} \rbrace)$. This gives a decomposition into $a_{k+1} = a_{k-1} + 2\gcd(s_k,s_{k+1},n) \le a_{k-1} + 2(s_{k+1}-s_k)$ cycles. Hence
+**Next step.** To go from $k$ to $k+1$, split $C(T_{k+1})$ into $C(T_{k-1})$ and $C(\lbrace s_k, s_{k+1} \rbrace)$. This gives a decomposition into $a_{k+1} = a_{k-1} + 2\gcd(s_k,s_{k+1},n) \le a_{k-1} + 2(s_{k+1}-s_k)$ cycles. Hence
 $$a_{k+1} + a_k \le (2s_k - s_1) + 2(s_{k+1} - s_k) = 2s_{k+1} - s_1.$$
 
 ## Conclusion

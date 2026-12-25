@@ -14,7 +14,7 @@ The [proof](PROOF.md) is half a page. It relies on one published theorem: Bermon
 
 - This is a special case. Hajós' conjecture for all graphs stays open.
 - If the circulant graph is connected, the bound would also follow from Alspach's conjecture (such graphs split into Hamilton cycles), but that is open too. The proof here does not need it.
-- The argument does not cover all abelian groups. In $\mathbb{Z}_3^2$ with three generators, singles and pairs give 5 cycles, and the bound is 4. (That graph is $K_{3,3,3}$, which does satisfy the conjecture.)
+- The argument does not cover all abelian groups. In $(\mathbb{Z}/3)^2$ with three generators, singles and pairs give 5 cycles, and the bound is 4. (That graph is $K_{3,3,3}$, which does satisfy the conjecture.)
 - The proof has not been refereed. Searches of arXiv, OpenAlex, Crossref, Zenodo, GitHub and the web on 25 December 2026 found no earlier proof for circulant graphs. If you know one, please open an issue.
 
 ## Checks
