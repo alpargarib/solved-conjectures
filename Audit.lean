@@ -33,3 +33,14 @@ example : SymmetricTrees.BroomStatement := SymmetricTrees.broom
 #print HajosCirculant.CycleDecomposition
 #check @HajosCirculant.hajos_circulant
 #print axioms HajosCirculant.hajos_circulant
+
+-- Result 8: definitions, main theorem and the two refuted conjectures.
+#print BipartiteLabeling.IsRhoLabeling
+#print BipartiteLabeling.IsOddGraceful
+#print BipartiteLabeling.IsGraceful
+#check @BipartiteLabeling.exists_connected_bipartite
+#check @BipartiteLabeling.not_all_bipartite_rho
+#check @BipartiteLabeling.not_all_bipartite_oddGraceful
+#print axioms BipartiteLabeling.exists_connected_bipartite
+#print axioms BipartiteLabeling.not_all_bipartite_rho
+#print axioms BipartiteLabeling.not_all_bipartite_oddGraceful

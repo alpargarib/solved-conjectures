@@ -5,3 +5,4 @@ import SolvedConjectures.HyperbolicPolygons.Statement
 import SolvedConjectures.GraphExcedances.Main
 import SolvedConjectures.SymmetricTrees.Main
 import SolvedConjectures.HajosCirculants.Main
+import SolvedConjectures.BipartiteLabelings.Main
