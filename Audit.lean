@@ -27,3 +27,9 @@ example : SymmetricTrees.BroomStatement := SymmetricTrees.broom
 #print axioms SymmetricTrees.broomVertex
 #print axioms SymmetricTrees.broom
 #print axioms SymmetricTrees.tree_isTree
+
+-- Result 7: the theorem of Bermond, Favaron and Maheo is an explicit hypothesis, not proved here.
+#print HajosCirculant.BermondFavaronMaheoCyclic
+#print HajosCirculant.CycleDecomposition
+#check @HajosCirculant.hajos_circulant
+#print axioms HajosCirculant.hajos_circulant

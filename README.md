@@ -20,6 +20,7 @@ The main theorem is fully checked by Lean, with no `sorry` and no axioms beyond 
 | # | Problem | Result |
 | :-: | :--- | :--- |
 | 3 | [Kazazi's backbite conjecture for Dirac graphs](results/backbite-dirac/) | Proved asymptotically: $\delta(G) \ge (1/2+\varepsilon)n$ makes the backbite graph of Hamiltonian paths connected for large $n$. Also proved at exactly $n/2$ for graphs containing a spanning $K_{\lfloor n/2\rfloor,\lceil n/2\rceil}$, and checked by computer for all graphs up to 11 vertices. [Efe Çam](https://github.com/the-arma-of-owl/kazazi-backbite-asymptotic) published a proof of the asymptotic statement about a day earlier. The full conjecture has since been proved by [Estereg](https://github.com/Estereg/math-results/tree/main/kazazi-backbite-conjecture) (computer-assisted) and [Kazazi](https://arxiv.org/abs/2612.06842). |
+| 7 | [Hajós' cycle decomposition conjecture](results/hajos-circulants/) | Proved for all circulant graphs: if the degrees are even, the edges split into at most $\lfloor (n-1)/2 \rfloor$ cycles. The proof uses a 1989 theorem of Bermond, Favaron and Maheo. Lean checks everything except that theorem, which it takes as a hypothesis. The conjecture for all graphs stays open. |
 
 ## Partial results
 
@@ -45,6 +46,7 @@ python3 results/hyperbolic-polygons/scripts/independent_check.py
 python3 results/graph-excedances/scripts/check_small_graphs.py 6   # needs nauty's geng
 python3 results/symmetric-trees/scripts/construct.py 12
 python3 results/symmetric-trees/scripts/check_independent.py 17 13
+python3 results/hajos-circulants/scripts/check.py 27 60 90
 python3 results/erdos-635/scripts/check_prime_powers.py          # the 160 million check is described on its page
 ```
 
@@ -52,7 +54,7 @@ The same Lean build runs automatically on every push (see the Actions tab).
 
 ## Credits
 
-Alpar Garib, together with Claude (Anthropic) and GPT Astra (OpenAI): 6.2 for results 1 and 3, 6.3 for results 2 and 4. Results 5 and 6 were made with Claude only.
+Alpar Garib, together with Claude (Anthropic) and GPT Astra (OpenAI): 6.2 for results 1 and 3, 6.3 for results 2 and 4. Results 5, 6 and 7 were made with Claude only.
 
 The Lean proof of result 2 uses Yuyang Zhao's formalization of the Lindemann–Weierstrass theorem. See [NOTICE](NOTICE).
 
